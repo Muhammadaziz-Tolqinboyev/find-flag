@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess The Country</title>
+  
+  <link rel="stylesheet" href="./main.css">
+  
+</head>
+
+<body>
+  
+  <header class="header">
+    <h1>🌍 Guess The Country</h1>
+  </header>
+  
+  <main>
+    
+    <section class="player-form">
+      
+      <h2>Enter your name</h2>
+      
+      <input class="js-player-name" placeholder="Your name">
+      <button class="js-start-btn">Start Game</button>
+      
+    </section>
+    
+    
+    <section class="game hidden">
+      
+      <h2>Guess the country</h2>
+      
+      <img class="js-flag" />
+      
+      <ul class="answers js-answers"></ul>
+      
+      <div class="game-info">
+        
+        <p>Score: <span class="js-score">0</span></p>
+        <p>Time: <span class="js-timer">15</span></p>
+        <p>Question: <span class="js-question-count">0</span>/10</p>
+        
+      </div>
+      
+    </section>
+    
+    
+    <section class="leaderboard">
+      
+      <h2>🏆 Global Leaderboard</h2>
+      
+      <ul class="js-leaderboard"></ul>
+      
+    </section>
+    
+  </main>
+  
+  
+  <template id="answer-template">
+    
+    <li class="answer-item">
+      <button class="answer-btn"></button>
+    </li>
+    
+  </template>
+  
+  <script type="module" src="./main.js"></script>
+  
+</body>
+</html>
